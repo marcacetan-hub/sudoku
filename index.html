@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Sudoku</h1>
+    <div id="stats-container">
+        <h2 id="errors-label">Errors: 0</h2>
+        <h2 id="time-label">Time: 0</h2>
+    </div>
+    <div id="game-container">
+        <canvas id="game-canvas" width="900" height="900"></canvas>
+        <canvas id="numbers-canvas" width="900" height="100"></canvas>
+    </div>
+    <div id="button-container">
+        <button id="check-solution-btn">Check Solution</button>
+        <button id="load-game-btn">Load Game</button>
+        <button id="save-game-btn">Save Game</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
